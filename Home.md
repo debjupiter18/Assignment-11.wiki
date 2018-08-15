@@ -1,4 +1,3 @@
-Welcome to the Assignment-11 wiki!
 a.What's the use of SQL Lite open helper class?
 
 
